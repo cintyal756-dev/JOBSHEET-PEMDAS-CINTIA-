@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CORTIS STORE — Official Merchandise & Albums</title>
+  <!-- Font & Icon -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Menghubungkan ke CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">CORTIS<span>STORE</span></a>
+      
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Cari album, lightstick, photocard...">
+      </div>
+
+      <button class="cart-btn" id="openCartBtn">
+        <i class="fas fa-shopping-bag"></i>
+        <span>Keranjang</span>
+        <span class="badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">NEW ERA COLLECTION 2026</span>
+        <h1>CORTIS 1st Full Album & Official Lightstick</h1>
+        <p>Dapatkan album eksklusif, official lightstick ver. 2, dan limited edition photocard set langsung dari official store.</p>
+        <a href="#catalog" class="btn-primary">Belanja Sekarang</a>
+      </div>
+      <div class="hero-visual">
+        <div class="glow-circle"></div>
+        <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80" alt="Cortis Album">
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG PRODUK -->
+  <main class="container main-section" id="catalog">
+    <div class="section-header">
+      <h2>Official Merchandise</h2>
+      <!-- Filter Kategori -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab active" data-category="all">Semua</button>
+        <button class="tab" data-category="album">Album</button>
+        <button class="tab" data-category="lightstick">Lightstick</button>
+        <button class="tab" data-category="photocard">Photocard</button>
+        <button class="tab" data-category="apparel">Apparel</button>
+      </div>
+    </div>
+
+    <!-- Grid Produk (Diisi otomatis lewat JavaScript) -->
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <!-- SIDEBAR KERANJANG BELANJA -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button class="close-btn" id="closeCartBtn"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Item keranjang muncul di sini -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total Pembayaran</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-checkout" id="checkoutBtn">Checkout Sekarang</button>
+    </div>
+  </aside>
+
+  <!-- MODAL CHECKOUT BERHASIL -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-box">
+      <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+      <h3>Pesanan Berhasil Dibuat!</h3>
+      <p>Terima kasih sudah berbelanja di CORTIS STORE. Kode pesananmu: <strong id="orderId">#CRT-0000</strong></p>
+      <button class="btn-primary" id="closeModalBtn">Selesai</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CORTIS Official Store. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Menghubungkan ke JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

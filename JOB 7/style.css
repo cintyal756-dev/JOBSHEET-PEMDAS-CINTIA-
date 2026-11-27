@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+    background: #1a1a2e;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #580303;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00f5d4;
+}
+
+#jumlah-keranjang {
+    background: #e94560;
+    border-radius: 50%;
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://via.placeholder.com/1200x400') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ca0d0d;
+    color: #1a1a2e;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #00c4aa;
+}
+
+/* Produk */
+.produk {
+    padding: 60px 0;
+    background: #f9f9f9;
+}
+
+.produk h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #1a1a2e;
+}
+
+.grid-produk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.kartu-produk {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.kartu-produk:hover {
+    transform: translateY(-5px);
+}
+
+.kartu-produk img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.kartu-produk h3 {
+    font-size: 18px;
+    padding: 15px 15px 5px;
+}
+
+.harga {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e94560;
+    padding: 0 15px 15px;
+}
+
+.tambah-keranjang {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a2e;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tambah-keranjang:hover {
+    background: #00f5d4;
+    color: #1a1a2e;
+}
+
+/* Modal Keranjang */
+.modal-keranjang {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+.tersembunyi {
+    display: none !important;
+}
+
+.isi-modal {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px;
+}
+
+.isi-modal h3 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.isi-modal ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.isi-modal li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.btn-tutup {
+    width: 100%;
+    padding: 10px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Tentang & Kontak */
+.tentang, .kontak {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.tentang h2, .kontak h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+}
+
+.kontak p {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}

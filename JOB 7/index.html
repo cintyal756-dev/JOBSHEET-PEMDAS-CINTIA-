@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cortis Official — Merchandise & Album</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">CORTIS</h1>
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="#" id="cart-btn">🛒 Keranjang <span id="jumlah-keranjang">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Bagian Beranda -->
+    <section id="beranda" class="hero">
+        <div class="hero-konten">
+            <h2>Merchandise Resmi Cortis</h2>
+            <p>Dapatkan Album, Lightstick, dan koleksi eksklusif lainnya hanya di sini!</p>
+            <a href="#produk" class="btn">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Bagian Produk -->
+    <section id="produk" class="produk">
+        <div class="container">
+            <h2>Produk Kami</h2>
+            <div class="grid-produk">
+                <!-- Produk 1 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="Album Cortis">
+                    <h3>Album Cortis — Edisi Lengkap</h3>
+                    <p class="harga">Rp 199.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="Lightstick">
+                    <h3>Official Lightstick Cortis</h3>
+                    <p class="harga">Rp 245.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="Photocard Set">
+                    <h3>Photocard Set — Member</h3>
+                    <p class="harga">Rp 85.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+
+                <!-- Produk 4 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="T-Shirt">
+                    <h3>Kaos Official Cortis Logo</h3>
+                    <p class="harga">Rp 120.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+
+                <!-- Produk 5 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="Poster">
+                    <h3>Poster Edisi Konser</h3>
+                    <p class="harga">Rp 65.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+
+                <!-- Produk 6 -->
+                <div class="kartu-produk">
+                    <img src="https://via.placeholder.com/250x250" alt="Keychain">
+                    <h3>Gantungan Kunci Lightstick</h3>
+                    <p class="harga">Rp 45.000</p>
+                    <button class="tambah-keranjang">➕ Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keranjang Popup -->
+    <div id="modal-keranjang" class="modal-keranjang tersembunyi">
+        <div class="isi-modal">
+            <h3>Keranjang Belanja</h3>
+            <ul id="daftar-keranjang"></ul>
+            <p class="total">Total: Rp <span id="total-harga">0</span></p>
+            <button id="tutup-modal" class="btn-tutup">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Bagian Tentang -->
+    <section id="tentang" class="tentang">
+        <div class="container">
+            <h2>Tentang Cortis</h2>
+            <p>Cortis adalah toko merchandise resmi yang menyediakan album, lightstick, dan berbagai barang koleksi berkualitas tinggi. Kami berkomitmen memberikan produk terbaik dan pelayanan yang memuaskan untuk para penggemar.</p>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="kontak" class="kontak">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p>📧 Email: info@cortis.id</p>
+            <p>📸 Instagram: @cortis.official</p>
+            <p>📍 Jakarta, Indonesia</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Cortis Official. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
